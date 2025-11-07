@@ -1,0 +1,22 @@
+
+{% extends "encyclopedia/layout.html" %}
+
+{% block title %}
+    Error for {{name}} entry!
+{% endblock %}
+
+{% block body %}
+
+<h1>{{name}} Entry</h1>
+<p> 
+ {% autoescape off %}  {{ page|safe }} {% endautoescape off %} 
+
+{% if error %}
+	{{error}}
+{% else %}
+	<a href="{% url 'edit_page' name  %}"> edit page </a>
+{% endif %}
+{% endblock %}
+
+
+

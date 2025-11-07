@@ -1,0 +1,18 @@
+
+{% extends "encyclopedia/layout_general.html" %}
+
+{% block title %}
+    Add a new entry page
+{% endblock %}
+
+{% block body %}
+
+ <h1>This is the new entry page </h1>
+	<form action="{% url 'my_entry' %}"  method="post">
+	{% csrf_token %}
+		{{ form.as_p }}
+	<input type="submit">  
+        </form>
+
+{% endblock %}
+

@@ -1,0 +1,17 @@
+{% extends "encyclopedia/layout_general.html" %}
+
+{% block title %}
+    Edit entry page
+{% endblock %}
+
+{% block body %}
+
+ <h1>Edit {{ name }} entry page </h1>
+
+        <form action="{% url 'add_edit' %}"  method="post">
+          {% csrf_token %}
+          {{ form.as_p }}    
+          <input type="submit">
+        </form>
+
+{% endblock %}

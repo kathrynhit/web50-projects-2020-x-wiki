@@ -1,0 +1,15 @@
+{% extends "encyclopedia/layout.html" %}
+
+{% block title %}
+    Results of entry page
+{% endblock %}
+
+{% block body %}
+
+ <h1>This is the Results of the {{ title }} entry page </h1>
+  The title: {{ title }}
+ <p>
+  Data:  {% autoescape off %}   {{ content|safe }} {% endautoescape off %}
+
+
+{% endblock %}
